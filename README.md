@@ -15,7 +15,7 @@ npm run build    # сборка в dist/
 
 ## Деплой на Vercel
 
-Подключите репозиторий в Vercel: Framework preset — Vite, build command `npm run build`, output `dist`.
+Настройки сборки заданы в `vercel.json` (Vite, `npm run build`, папка `dist`), менять их в панели Vercel не нужно.
 
 ## База данных
 
